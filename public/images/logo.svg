@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="https://res.cloudinary.com/dvauarkh6/image/upload/v1766501196/ChatGPT_Image_Dec_23__2025__03_40_43_PM-removebg-preview_kc3xcb.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary Meta Tags -->
+    <title>Anytime Home Care - Nurse-Owned Professional Home Care in Houston & Gulf Coast</title>
+    <meta name="title" content="Anytime Home Care - Nurse-Owned Professional Home Care in Houston & Gulf Coast" />
+    <meta name="description" content="Nurse-owned professional home care services in Houston & Gulf Coast Counties. Anytime Home Care provides compassionate personal care, companion care, respite care, specialized care, and end-of-life care. Licensed, insured, and trusted by families." />
+    <meta name="keywords" content="home care services, Houston TX, Gulf Coast home care, Corpus Christi TX, senior care, personal care services, companion care, respite care, specialized care, end-of-life care, Anytime Home Care, nurse-owned home care, Texas home care, in-facility care" />
+    <meta name="author" content="Anytime Home Care" />
+    <meta name="robots" content="index, follow" />
+    <meta name="language" content="English" />
+    <meta name="revisit-after" content="7 days" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://anytimehomecarellc.com/" />
+    <meta property="og:title" content="Anytime Home Care - Nurse-Owned Professional Home Care in Houston & Gulf Coast" />
+    <meta property="og:description" content="Nurse-owned professional home care services in Houston & Gulf Coast Counties. Compassionate personal care, companion care, respite care, specialized care, and end-of-life care. Licensed, insured, and trusted by families." />
+    <meta property="og:image" content="https://res.cloudinary.com/dvauarkh6/image/upload/v1766501196/ChatGPT_Image_Dec_23__2025__03_40_43_PM-removebg-preview_kc3xcb.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="Anytime Home Care" />
+    <meta property="og:locale" content="en_US" />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://anytimehomecarellc.com/" />
+    <meta property="twitter:title" content="Anytime Home Care - Nurse-Owned Professional Home Care in Houston & Gulf Coast" />
+    <meta property="twitter:description" content="Nurse-owned professional home care services in Houston & Gulf Coast Counties. Compassionate personal care, companion care, respite care, specialized care, and end-of-life care." />
+    <meta property="twitter:image" content="https://res.cloudinary.com/dvauarkh6/image/upload/v1766501196/ChatGPT_Image_Dec_23__2025__03_40_43_PM-removebg-preview_kc3xcb.png" />
+    
+    <!-- Additional SEO Meta Tags -->
+    <meta name="theme-color" content="#22012c" />
+    <meta name="msapplication-TileColor" content="#22012c" />
+    <meta name="msapplication-TileImage" content="https://res.cloudinary.com/dvauarkh6/image/upload/v1766501196/ChatGPT_Image_Dec_23__2025__03_40_43_PM-removebg-preview_kc3xcb.png" />
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://anytimehomecarellc.com/" />
+    
+    <!-- Geo Tags -->
+    <meta name="geo.region" content="US-TX" />
+    <meta name="geo.placename" content="Corpus Christi" />
+    <meta name="geo.position" content="27.8006;-97.3964" />
+    <meta name="ICBM" content="27.8006, -97.3964" />
+
+    <!-- Business Information -->
+    <meta name="business:contact_data:locality" content="Corpus Christi" />
+    <meta name="business:contact_data:region" content="TX" />
+    <meta name="business:contact_data:country_name" content="United States" />
+    <meta name="business:contact_data:phone_number" content="+1 361-356-1102" />
+    <meta name="business:contact_data:email" content="info@anytimehomecarellc.com" />
+    
+    <!-- Structured Data - Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Anytime Home Care",
+      "alternateName": "Anytime Home Care LLC",
+      "url": "https://anytimehomecarellc.com",
+      "logo": "https://res.cloudinary.com/dvauarkh6/image/upload/v1766501196/ChatGPT_Image_Dec_23__2025__03_40_43_PM-removebg-preview_kc3xcb.png",
+      "description": "Nurse-owned professional home care services in Houston & Gulf Coast Counties. Providing compassionate personal care, companion care, respite care, specialized care, and end-of-life care for seniors and individuals with disabilities.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Corpus Christi",
+        "addressRegion": "TX",
+        "addressCountry": "US"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1 361-356-1102",
+        "contactType": "customer service",
+        "email": "info@anytimehomecarellc.com",
+        "availableLanguage": "English"
+      },
+      "foundingDate": "2025",
+      "serviceArea": [
+        {
+          "@type": "City",
+          "name": "Houston",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Texas"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Corpus Christi",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Texas"
+          }
+        }
+      ]
+    }
+    </script>
+    
+    <!-- Structured Data - Service -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Home Care Services",
+      "description": "Nurse-owned professional home care services for seniors and individuals with disabilities in Houston & Gulf Coast Counties. Includes personal care, companion care, respite care, in-facility care, specialized care, and end-of-life care.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Anytime Home Care",
+        "url": "https://anytimehomecarellc.com"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Houston",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Texas"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Corpus Christi",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Texas"
+          }
+        }
+      ],
+      "serviceType": "Home Health Care",
+      "category": "Health and Wellness",
+      "offers": {
+        "@type": "Offer",
+        "description": "Comprehensive home care services including personal care, companion care, respite care, specialized care, and end-of-life care",
+        "availability": "https://schema.org/InStock"
+      }
+    }
+    </script>
+    
+    <!-- Structured Data - Local Business -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "@id": "https://anytimehomecarellc.com/#organization",
+      "name": "Anytime Home Care",
+      "image": "https://res.cloudinary.com/dvauarkh6/image/upload/v1766501196/ChatGPT_Image_Dec_23__2025__03_40_43_PM-removebg-preview_kc3xcb.png",
+      "description": "Nurse-owned professional home care services in Houston & Gulf Coast Counties",
+      "url": "https://anytimehomecarellc.com",
+      "telephone": "+1 361-356-1102",
+      "email": "info@anytimehomecarellc.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Corpus Christi",
+        "addressRegion": "TX",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 27.8006,
+        "longitude": -97.3964
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "17:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Saturday", "Sunday"],
+          "description": "On-call service available"
+        }
+      ],
+      "priceRange": "$$",
+      "paymentAccepted": "Insurance, Visa, Mastercard, Discover",
+      "currenciesAccepted": "USD"
+    }
+    </script>
+    
+    <!-- Preconnect to external domains -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Manrope:wght@200..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    
+    <!-- DNS Prefetch for performance -->
+    <link rel="dns-prefetch" href="//fonts.googleapis.com">
+    <link rel="dns-prefetch" href="//fonts.gstatic.com">
+    
+    <!-- Apple Touch Icons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="https://res.cloudinary.com/dvauarkh6/image/upload/v1766501196/ChatGPT_Image_Dec_23__2025__03_40_43_PM-removebg-preview_kc3xcb.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="https://res.cloudinary.com/dvauarkh6/image/upload/v1766501196/ChatGPT_Image_Dec_23__2025__03_40_43_PM-removebg-preview_kc3xcb.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="https://res.cloudinary.com/dvauarkh6/image/upload/v1766501196/ChatGPT_Image_Dec_23__2025__03_40_43_PM-removebg-preview_kc3xcb.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="https://res.cloudinary.com/dvauarkh6/image/upload/v1766501196/ChatGPT_Image_Dec_23__2025__03_40_43_PM-removebg-preview_kc3xcb.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="https://res.cloudinary.com/dvauarkh6/image/upload/v1766501196/ChatGPT_Image_Dec_23__2025__03_40_43_PM-removebg-preview_kc3xcb.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="https://res.cloudinary.com/dvauarkh6/image/upload/v1766501196/ChatGPT_Image_Dec_23__2025__03_40_43_PM-removebg-preview_kc3xcb.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="https://res.cloudinary.com/dvauarkh6/image/upload/v1766501196/ChatGPT_Image_Dec_23__2025__03_40_43_PM-removebg-preview_kc3xcb.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="https://res.cloudinary.com/dvauarkh6/image/upload/v1766501196/ChatGPT_Image_Dec_23__2025__03_40_43_PM-removebg-preview_kc3xcb.png">
+    <link rel="apple-touch-icon" sizes="57x57" href="https://res.cloudinary.com/dvauarkh6/image/upload/v1766501196/ChatGPT_Image_Dec_23__2025__03_40_43_PM-removebg-preview_kc3xcb.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="https://res.cloudinary.com/dvauarkh6/image/upload/v1766501196/ChatGPT_Image_Dec_23__2025__03_40_43_PM-removebg-preview_kc3xcb.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://res.cloudinary.com/dvauarkh6/image/upload/v1766501196/ChatGPT_Image_Dec_23__2025__03_40_43_PM-removebg-preview_kc3xcb.png">
+    
+    <!-- Manifest -->
+    <link rel="manifest" href="/manifest.json">
+    <script type="module" crossorigin src="/assets/index-BLJmZqKz.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DPxb3dRw.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
